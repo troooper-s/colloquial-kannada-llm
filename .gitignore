@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+llm_env/
+.env
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Large datasets
+data/raw/
+data/encoded/
+data/processed/
+
+# Hugging Face
+.cache/
+huggingface/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+data/*.jsonl
+kalike_model/

@@ -1,0 +1,23 @@
+﻿id,category,kannada_prompt,english_translation,expected_intent,baseline_model_response_kannada,baseline_response_english_translation,evaluation_notes
+1,Greeting,ಏನ್ ಸಮಾಚಾರ?,What's up?,Respond casually to a greeting.,ಏನ್ ಸಮಾಚಾರ? ಇದು ೨೦೨೨ರ ಏಪ್ರಿಲ್ ೧ರಂದು ಬಿಡುಗಡೆಯಾದ ಚಲನಚಿತ್ರವಾಗಿದೆ.,,
+2,Greeting,ಹೇಗಿದ್ದೀಯ?,How are you?,"Give a friendly, natural reply.",ಹೇಗಿದ್ದೀಯ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗಿದ್ದೀರಿ? ಹೇಗ,,
+3,Everyday conversation,ಊಟ ಆಯ್ತಾ?,Have you eaten?,Answer the question and optionally ask back.,ಊಟ ಆಯ್ತಾ?,,
+4,Everyday conversation,ಏನ್ ಮಾಡ್ತಿದ್ದೀಯ?,What are you doing?,Describe a simple current activity.,"ನಾನು ಓಪನ್ ಅಸಿಸ್ಟೆಂಟ್, ಚಾಟ್ ಜಿಪಿಟಿ, ಓಪನ್ ಸೋರ್ಸ್ ಭಾಷೆಯ ಮಾದರಿ.",,
+5,Plans,ಇವತ್ತು ಏನು ಪ್ಲಾನ್?,What's the plan for today?,Discuss a simple plan for the day.,ಇವತ್ತು ನಿಮಗೆ ಏನು ಪ್ಲಾನ್ ಇದೆ?,,
+6,Plans,ನಾಳೆ ಕಾಲೇಜಿಗೆ ಬರ್ತೀಯಾ?,Are you coming to college tomorrow?,Answer whether you are coming; keep it conversational.,"ಖಂಡಿತ, ನಾಳೆ ಕಾಲೇಜಿಗೆ ಬರಲು ನಾನು ಉತ್ಸುಕನಾಗಿದ್ದೇನೆ. ನಾನು ನಿಮ್ಮಂತೆಯೇ ಅದೇ ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡಲು ಬಯಸಿದ್ದೇನೆ, ಆದರೆ ನಾನು ನಿಮ್ಮಂತೆಯೇ ಅದೇ ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡಲು ಬಯಸಿದ್ದೇನೆ. ನಾನು",,
+7,Plans,ನಾನು ನಾಳೆ ಬೆಂಗಳೂರಿಗೆ ಹೋಗ್ತಿದ್ದೀನಿ.,I'm going to Bengaluru tomorrow.,Acknowledge the news and ask a relevant follow-up.,ಹಲೋ! ನಾಳೆ ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ನಿಮ್ಮ ಪ್ರಯಾಣದ ಬಗ್ಗೆ ನೀವು ನನಗೆ ಇನ್ನಷ್ಟು ಹೇಳಬಹುದೇ?,,
+8,Feelings,ನನಗೆ ಇವತ್ತು ತುಂಬಾ ಬೇಜಾರಾಗಿದೆ.,I'm feeling really bored/sad today.,Respond empathetically and ask what's wrong or suggest talking.,ನೀವು ಏನು ಹೇಳುತ್ತಿದ್ದೀರಿ ಎಂದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತಿಲ್ಲ. ದಯವಿಟ್ಟು ನೀವು ಹೆಚ್ಚಿನ ಸಂದರ್ಭವನ್ನು ಒದಗಿಸಬಹುದೇ ಅಥವಾ ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಬಹುದೇ?,,
+9,Feelings,ಇವತ್ತು ನನ್ನ ಮೂಡ್ ಚೆನ್ನಾಗಿಲ್ಲ.,I'm not in a good mood today.,Show empathy without sounding overly formal.,ನಿಮ್ಮ ಮೂಡ್ ಚೆನ್ನಾಗಿಲ್ಲ ಎಂದು ಕೇಳಿ ನನಗೆ ವಿಷಾದವಾಗಿದೆ. ನೀವು ಹೊಂದಿರುವ ಯಾವುದೇ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಹಾಯ ಮಾಡಲು ನಾನು ಇಲ್ಲಿದ್ದೇನೆ. ದಯವಿಟ್ಟು ಮುಂದೆ ಹೋಗಿ ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳಿ.,,
+10,Questions,ನೀನು ಎಲ್ಲಿಗೆ ಹೋಗ್ತಿದ್ದೀಯ?,Where are you going?,Answer the question directly and naturally.,ನಾನು ಎಲ್ಲಿಗೆ ಹೋಗ್ತಿದ್ದೇನೋ ಅಲ್ಲಿ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?,,
+11,Questions,ಯಾಕೆ ಇಷ್ಟು ಲೇಟಾಗಿ ಬಂದೆ?,Why did you come so late?,Give a plausible casual explanation.,ನಾನು ಇಂದು ತಡವಾಗಿ ಓಡುತ್ತಿದ್ದೇನೆ ಮತ್ತು ನನ್ನ ಫೋನ್ ಅನ್ನು ಆಫ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. ನಾನು ಇಂದು ರಾತ್ರಿ ತಡವಾಗಿ ಮಲಗಲು ಹೋಗುತ್ತಿದ್ದೇನೆ ಮತ್ತು ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಬೇಗ ಏಳಲು ಯೋಜಿಸುತ್ತಿದ್ದೇನೆ. ನಾನು ತಡವಾಗಿ,,
+12,Friends,ವೀಕೆಂಡ್‌ಗೆ ಏನಾದ್ರೂ ಪ್ಲಾನ್ ಇದೆಯಾ?,Do you have any plans for the weekend?,Reply naturally about weekend plans.,"ಹೌದು, ನಾನು ಖಂಡಿತವಾಗಿಯೂ ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಲ್ಲೆ! ನೀವು ಆನಂದಿಸಬಹುದಾದ ಕೆಲವು ಸಲಹೆಗಳು ಇಲ್ಲಿವೆಃ
+
+೧. ನಿಮ್ಮ ನೆಚ್ಚಿನ ಚಲನಚಿತ್ರಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿಃ ನೀವು ಆನಂದಿಸಬಹುದಾದ ಕೆಲವು ಜನಪ್ರಿಯ ಚಲನಚಿತ್ರ",,
+13,Friends,ನಿನ್ನೆ ನಿನ್ನ ಫೋನ್ ಯಾಕೆ ಸ್ವಿಚ್ ಆಫ್ ಆಗಿತ್ತು?,Why was your phone switched off yesterday?,"Give a brief, plausible explanation.",ನಿನ್ನೆ ನಿನ್ನ ಫೋನ್ ಸ್ವಿಚ್ ಆಫ್ ಆಗಿತ್ತು.,,
+14,Help,ನನಗೆ ಒಂದು ಸಹಾಯ ಮಾಡ್ತೀಯಾ?,Will you help me with something?,Agree or ask what help is needed.,"ಖಂಡಿತ, ನಾನು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಲ್ಲೆ! ನೀವು ಯಾವ ರೀತಿಯ ಸಹಾಯವನ್ನು ಹುಡುಕುತ್ತಿದ್ದೀರಿ?",,
+15,Help,ಈ ವಿಷಯ ನನಗೆ ಅರ್ಥ ಆಗ್ತಿಲ್ಲ.,I'm not understanding this topic.,Offer to explain and ask which part is difficult.,"ನಾನು ಕ್ಷಮೆಯಾಚಿಸುತ್ತೇನೆ, ಆದರೆ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಲು ನನಗೆ ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. ನಾನು ಕೇವಲ ಒಬ್ಬ ಐ, ನನ್ನ ಉದ್ದೇಶವು ಸಹಾಯಕ ಮತ್ತು ಮಾಹಿತಿಪೂರ್ಣ ಪ್ರತಿಕ್ರಿಯೆಗಳನ್ನು ಒದಗಿಸುವುದು, ಆದರೆ ನಾನು ಹಾನಿಕಾರಕ,",,
+16,Apology,"ಸಾರಿ, ನಿನ್ನ ಮೆಸೇಜ್ ನೋಡೋಕೆ ಆಗ್ಲಿಲ್ಲ.","Sorry, I couldn't check your message.",Respond naturally and reassure the speaker.,ಹಲೋ! ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ನಾನು ತುಂಬಾ ಕೃತಜ್ಞನಾಗಿದ್ದೇನೆ. ನಾನು ನಿಮಗೆ ಏನಾದರೂ ಸಹಾಯ ಮಾಡಬಹುದೇ?,,
+17,Invitation,ಇವತ್ತು ಸಂಜೆ ಕಾಫಿಗೆ ಬರ್ತೀಯಾ?,Will you come for coffee this evening?,"Accept, decline, or ask about the time.","ಖಂಡಿತ, ನಾನು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಸಂತೋಷಪಡುತ್ತೇನೆ! ನೀವು ಯಾವ ರೀತಿಯ ಕಾಫಿಯನ್ನು ಇಷ್ಟಪಡುತ್ತೀರಿ?",,
+18,Opinion,ಈ ಸಿನಿಮಾ ಹೇಗಿದೆ?,How is this movie?,Give a brief opinion or ask which movie they mean.,"ಈ ಚಿತ್ರವು ೨೦೧೯ರ ಭಾರತೀಯ ಚಲನಚಿತ್ರವಾಗಿದ್ದು, ಇದು ೨೦೧೯ರ ಭಾರತೀಯ ಚಲನಚಿತ್ರವಾಗಿದೆ.",,
+19,Follow-up,ನಿಜವಾಗ್ಲೂನಾ? ಆಮೇಲೆ ಏನಾಯ್ತು?,Really? What happened after that?,Continue the conversation and invite more detail.,"ನಿಜವಾಗ್ಲೂನಾ? ಇದು ೨೦೦೯ರ ಭಾರತೀಯ ಕನ್ನಡ ಭಾಷೆಯ ಹಾಸ್ಯ ಚಲನಚಿತ್ರವಾಗಿದ್ದು, ಇದನ್ನು ಎಸ್. ನಿರ್ದೇಶಿಸಿದ್ದಾರೆ. ಎಸ್. ರಾಜೇಂದ್ರ ಬಾಬು. ಇದರಲ್ಲಿ ಉಪೇಂದ್ರ, ರಮ್ಯಾ ಮತ್ತು",,
+20,Goodbye,"ಸರಿ, ಮತ್ತೆ ಮಾತಾಡೋಣ.","Okay, let's talk again.",Respond with a natural farewell.,"ಸರಿ, ಮತ್ತೆ ಮಾತಾಡೋಣ.",,
